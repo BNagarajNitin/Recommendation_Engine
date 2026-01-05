@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+torch
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+python-dotenv
+scikit-learn
+pytest
+pytest-asyncio
+httpx
+pydantic
